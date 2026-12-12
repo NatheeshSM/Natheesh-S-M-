@@ -3,9 +3,9 @@
 
 # 👋 Hi, I'm Natheesh S M
 
-### 🚀 Artificial Intelligence & Machine Learning Engineer | Java Developer | Python Enthusiast | Problem Solver
+### 🚀 Artificial Intelligence & Machine Learning Engineer | Python Enthusiast | Problem Solver
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+%26+Machine+Learning;Java+Developer;Python+Developer;Data+Science+Enthusiast;Open+Source+Learner;Future+Software+Engineer;Building+AI+Solutions+Every+Day" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+%26+Machine+Learning;Python+Developer;Data+Science+Enthusiast;Open+Source+Learner;Future+Software+Engineer;Building+AI+Solutions+Every+Day" alt="Typing SVG"/>
 
 <br>
 
