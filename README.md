@@ -40,11 +40,9 @@
 🌱 Currently Learning
 
 - Data Structures & Algorithms
-- Java
 - Machine Learning
 - Deep Learning
 - System Design
-- Full Stack Development
 
 🏆 **Achievements**
 
@@ -58,7 +56,7 @@
 
 - Crack TCS NQT
 - Secure an AI/ML or Software Development Internship
-- Become a Software Development Engineer
+- Become a AI Engineer
 
 📍 Tamil Nadu, India
 
@@ -88,10 +86,6 @@
 
 <img src="https://skillicons.dev/icons?i=python"/>
 
-<img src="https://skillicons.dev/icons?i=java"/>
-
-<img src="https://skillicons.dev/icons?i=c"/>
-
 <img src="https://skillicons.dev/icons?i=mysql"/>
 
 </p>
@@ -105,18 +99,6 @@
 <img src="https://skillicons.dev/icons?i=opencv"/>
 
 <img src="https://skillicons.dev/icons?i=anaconda"/>
-
-</p>
-
-## Web Development
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=javascript"/>
 
 </p>
 
@@ -212,16 +194,15 @@
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
 - ✅ Solve **500+ LeetCode Problems**
-- ✅ Master **Java & DSA**
+- ✅ Master **Python & DSA**
 - ✅ Build **10+ AI Projects**
 - ✅ Learn **System Design**
 - ✅ Contribute to Open Source
-- ✅ Crack **TCS NQT**
 - ✅ Secure an AI/ML or SDE Internship
-- ✅ Become a Software Development Engineer
+- ✅ Become a AI Engineer
 
 ---
 
@@ -230,7 +211,6 @@
 - Artificial Intelligence
 - Machine Learning
 - Deep Learning
-- Java Development
 - Data Structures & Algorithms
 - Spring Boot
 - SQL
